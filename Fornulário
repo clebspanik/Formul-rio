@@ -1,0 +1,108 @@
+<!DOCTYPE html> <!--Deine o tipo de documento-->
+<html lang="pt-BR"> <!--Início do HTML com idioma definido-->
+<meta charset="UTF-8"> <!-- Suporte a acentuação -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividade -->
+<meta name="description" content="Descrição do site para SEO">
+<meta name="author" content="Seu Nome">
+<title> FORMULÁRIO DE REGISTRO DE CLIENTE</title>
+<link rel="stylesheet" href="style.css"> <!-- Arquivo CSS externo -->
+</head>
+<body>
+  <div class="form-box">
+
+    <h2>FORMULÁRIO DE REGISTRO DE CLIENTE</h2>
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome"><br><br>
+
+      <label for="cpf">CPF:</label>
+      <input type="text" id="cpf" name="cpf"><br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email"><br><br>
+
+      <label for="telefone">Telefone:</label>
+      <input type="tel" id="telefone" name="telefone"><br><br>
+
+      <label for="sexo">Sexo:</label>
+      <select id="sexo" name="sexo">
+        <option value="">Selecione</option>
+        <option value="masculino">Masculino</option>
+        <option value="feminino">Feminino</option>
+        <option value="outro">Outro</option>
+      </select><br><br>
+
+      <label for="senha">Senha:</label>
+      <input type="password" id="senha" name="senha"><br><br>
+
+      <button type="submit">Enviar</button>
+    </form>
+    
+    <p class="footer-text">todos os direitos reservados</p>
+  </div>
+</body>
+</html>
+body {
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.form-box {
+  background-color: #ffffff; /* cor do box */
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2); /* sombra para destacar */
+  width: 350px;
+}
+
+h2 {
+  color: #8a2be2; /* roxo */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+button {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 20px;
+  background-color: #8a2be2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #7a1bd1;
+}
+
+.footer-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 12px;
+  color: #333;
+}
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
